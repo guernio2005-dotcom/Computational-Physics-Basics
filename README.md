@@ -1,6 +1,6 @@
 # Fisica Computazionale
 
-Raccolta dei miei progetti di Fisica Computazionale in Python: metodi numerici per equazioni differenziali, elettrostatica, meccanica quantistica, processi stocastici e dinamica molecolare.
+Programmi di base di fisica computazionale, scritti in Python. I programmi sono divisi per argomenti, ed è indicato l'algoritmo predominante per ogni simulazione. Argomenti trattati finora: metodi numerici per equazioni differenziali, elettrostatica, meccanica quantistica, processi stocastici e dinamica molecolare.
 
 > _Introduzione da completare._
 
